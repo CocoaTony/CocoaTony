@@ -15,7 +15,7 @@ Here are some ideas to get you started:
 # Hi there, I'm Tharit Suttitham (CocoaTony) 👋
 
 🎓 **B.Sc. in Information Technology**  
-💻 **Software Developer | IT Support & System Coordinator**  
+💻 **Software Developer | IT Support**  
 👨‍🏫 Former Technical Lab Instructor (3+ years of experience supporting students & academic labs)
 
 ---

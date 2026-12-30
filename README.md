@@ -12,23 +12,23 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-# Hi there, I'm Tharit Suttitham (CocoaTony) 👋
+# Hi there, I'm Tharit Suttitham (CocoaTony) 
 
 🎓 **B.Sc. in Information Technology**  
 💻 **Software Developer | IT Support**  
-👨‍🏫 Former Technical Lab Instructor (3+ years of experience supporting students & academic labs)
+ Former Technical Lab Instructor (3+ years of experience supporting students & academic labs)
 
 ---
 
-### 🚀 About Me
-- 🔭 I'm currently working as Technical Support Engineer
-- 🌐 Experienced in developing **Interactive 3D Web Applications**, **Cross-Platform Mobile Apps**, and **Full-Stack Systems**.
-- 🛠️ Strong background in **IT Support, Network Administration (TCP/IP, OSI Model), Hardware Troubleshooting, and Database Design/Modeling**.
-- 🎯 Passionate about building intuitive user experiences, real-time multiplayer architectures, and reliable IT infrastructure.
+###  About Me
+-  I'm currently working as Technical Support Engineer
+-  Experienced in developing **Interactive 3D Web Applications**, **Cross-Platform Mobile Apps**, and **Full-Stack Systems**.
+-  Strong background in **IT Support, Network Administration (TCP/IP, OSI Model), Hardware Troubleshooting, and Database Design/Modeling**.
+-  Passionate about building intuitive user experiences, real-time multiplayer architectures, and reliable IT infrastructure.
 
 ---
 
-### 🛠️ Tech Stack & Skills
+###  Tech Stack & Skills
 
 #### **Frontend, Framework, 3D Web & Mobile Development**
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
@@ -56,14 +56,14 @@ Here are some ideas to get you started:
 
 ---
 
-### 📂 Highlighted Projects
+###  Highlighted Projects
 
-- 🎲 **3D Web & AR Multiplayer Framework:** Developed a real-time multiplayer 3D board game framework integrating **React, TypeScript, Three.js (React Three Fiber), Babylon.js, Node.js, and Firebase**, featuring custom 3D GLB assets and Augmented Reality (AR) support.
-- 📱 **Mobile POS Application (`shop_pos_app`):** Built a point-of-sale mobile application using **Flutter** and **Supabase** for inventory and transaction management.
-- 🦷 **Dental Booking System:** Contributed to a web application and database management project for clinic appointment scheduling.
+-  **3D Web & AR Multiplayer Framework:** Developed a real-time multiplayer 3D board game framework integrating **React, TypeScript, Three.js (React Three Fiber), Babylon.js, Node.js, and Firebase**, featuring custom 3D GLB assets and Augmented Reality (AR) support.
+-  **Mobile POS Application (`shop_pos_app`):** Built a point-of-sale mobile application using **Flutter** and **Supabase** for inventory and transaction management.
+-  **Dental Booking System:** Contributed to a web application and database management project for clinic appointment scheduling.
 
 ---
 
-### 📫 Connect with Me
+###  Connect with Me
 - **GitHub:** [github.com/CocoaTony](https://github.com/CocoaTony)
 - **Facebook** [Facebook/Tharit](https://www.facebook.com/tharit.suttitham.2024/)
